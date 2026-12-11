@@ -1,0 +1,11 @@
+{
+  "name": "local-plugins",
+  "owner": { "name": "Guyk" },
+  "plugins": [
+    {
+      "name": "software-factory",
+      "source": "./plugins/software-factory",
+      "description": "Seven-skill pipeline: wire, intake, decide, plan, build, review, ship."
+    }
+  ]
+}
